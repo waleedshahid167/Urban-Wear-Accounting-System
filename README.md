@@ -19,7 +19,7 @@ Urban Wear (modelled as a sole proprietorship in Rawalpindi/Islamabad) sells uns
 - Verify accuracy with 24 control checks
 
 ## Tools
-Microsoft Excel (no macros): SUMIFS, SUMPRODUCT, COUNTIFS, INDEX/MATCH, EOMONTH, EDATE, charts.
+Microsoft Excel: SUMIFS, SUMPRODUCT, COUNTIFS, INDEX/MATCH, EOMONTH, EDATE, charts.
 
 ## Data
 32 worksheets · 6,305 sales lines · 162 purchases · 144 production work orders · 268 expenses · 38 staff (placeholder roster) · 720 journal lines · 24 accounts.
