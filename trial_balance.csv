@@ -1,0 +1,26 @@
+Code,Account name,Normal balance,Pre-closing Debit,Pre-closing Credit,Closing entry Debit,Closing entry Credit,Post-closing Debit,Post-closing Credit
+1000,Cash on Hand - Rawalpindi/Islamabad,Debit,50501.95,0,0,0,50501.95,0
+1010,Bank Account - Primary Operating/POS & Card Payment Clearing,Debit,16249819.28,0,0,0,16249819.28,0
+1100,Online Gateway Clearing/COD Courier Receivables,Debit,490020.44,0,0,0,490020.44,0
+1105,Trade Accounts Receivable (B2B / Wholesale Debtors),Debit,5087114.21,0,0,0,5087114.21,0
+1110,Finished Goods Inventory/Raw Materials & Fabric Inventory,Debit,8052653,0,0,0,8052653,0
+1115,Employee Loans & Advances Receivable,Debit,55000,0,0,0,55000,0
+1120,Shop Fixtures & Fittings/POS Hardware & IT Equipment,Debit,0,0,0,0,0,0
+1130,Accumulated Depreciation - Fixtures,Credit,0,0,0,0,0,0
+1140,Accounts Payable - Trade Vendors,Credit,0,3355759.0,0,0,0,3355759.0
+1200,Accrued Store Expenses,Credit,0,214038,0,0,0,214038
+1210,FBR Sales Tax Payable/Withholding Tax Payable (WHT),Credit,0,5496.77,0,0,0,5496.77
+1220,Salaries & Store Wages/EOBI & Payroll Liabilities,Credit,0,2097300,0,0,0,2097300
+1300,Owner's Capital/Owner's Drawings,Credit,0,15550000,0,0,0,15550000
+1310,Retained Earnings / P&L Summary,Credit,0,0,0,8762515.11,0,8762515.11
+1320,Retail Sales - Rawalpindi/Islamabad,Credit,0,66952757.97,66952757.97,0,0,0
+1390,Online Apparel Sales,Credit,0,24884790.06,24884790.06,0,0,0
+2000,Sales Discounts & Returns,Debit,2262168.27,0,0,2262168.27,0,0
+2100,COGS - Apparel Stock Purchased/Freight Inbound & Carriage/E-commerce Packaging,Debit,60402277,0,0,60402277,0,0
+2110,Shop Rent - Rawalpindi/Islamabd,Debit,3000000,0,0,3000000,0,0
+2120,Utilities - Rawalpindi/Islamabad,Debit,1810468,0,0,1810468,0,0
+2130,Online Courier & Delivery Fees/Payment Gateway & Card POS Fees,Debit,1633266.8,0,0,1633266.8,0,0
+2140,"Marketing & Digital Advertising/Software, POS & Internet",Debit,6282200,0,0,6282200,0,0
+2145,"Salaries, Wages & Employee Benefits Expense (Admin & Retail)",Debit,8747000,0,0,8747000,0,0
+2150,Bank Interest & Scrap Income,Credit,0,1062347.15,1062347.15,0,0,0
+,Total,,114122488.95,114122488.95,92899895.18,92899895.18,29985108.88,29985108.88

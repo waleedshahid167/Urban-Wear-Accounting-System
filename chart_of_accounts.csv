@@ -1,0 +1,25 @@
+Account Code,Account Name,Account Type,Sub-Category,Normal Balance,Branch / Scope,Status,Description
+1000,Cash on Hand - Rawalpindi/Islamabad,Asset,Current Asset,Debit,RWP/ISB,Original,Petty cash and daily till cash at RWP/ISB branch
+1010,Bank Account - Primary Operating/POS & Card Payment Clearing,Asset,Current Asset,Debit,Shared,Original,Main commercial bank account for deposits and payments
+1100,Online Gateway Clearing/COD Courier Receivables,Asset,Current Asset,Debit,Shared,Original,Payment gateway balances (Stripe/PayFast) & COD couriers awaiting payout
+1105,Trade Accounts Receivable (B2B / Wholesale Debtors),Asset,Current Asset,Debit,Shared,Added (Approved),Credit sales of bulk unstitched fabric or stitched garments to wholesalers/boutiques
+1110,Finished Goods Inventory/Raw Materials & Fabric Inventory,Asset,Current Asset,Debit,Shared,Original,Ready-to-sell apparel stock and raw fabric inventory
+1115,Employee Loans & Advances Receivable,Asset,Current Asset,Debit,Shared,Added (Approved),Salary advances and staff loans recoverable via monthly payroll deductions
+1120,Shop Fixtures & Fittings/POS Hardware & IT Equipment,Asset,Non-Current Asset,Debit,Shared,Original,"Display racks, lighting, store fit-outs, and POS hardware"
+1130,Accumulated Depreciation - Fixtures,Asset,Non-Current Asset,Credit,Shared,Original,Contra-asset for cumulative depreciation on fixtures
+1140,Accounts Payable - Trade Vendors,Liability,Current Liability,Credit,Shared,Original,"Unpaid balances owed to fabric mills, trim suppliers, and stitching vendors"
+1200,Accrued Store Expenses,Liability,Current Liability,Credit,Shared,Original,Unpaid end-of-month utilities and store bills
+1210,FBR Sales Tax Payable/Withholding Tax Payable (WHT),Liability,Current Liability,Credit,Shared,Original,Output sales tax collected on sales & PAYE/WHT awaiting FBR deposit
+1220,Salaries & Store Wages/EOBI & Payroll Liabilities,Liability,Current Liability,Credit,Shared,Original,Unpaid net salaries and statutory employee/employer EOBI contributions
+1300,Owner's Capital/Owner's Drawings,Equity,Owner's Equity,Credit,Shared,Original,Capital invested into Urban Wear by proprietor
+1310,Retained Earnings / P&L Summary,Equity,Owner's Equity,Credit,Shared,Original,Accumulated net profits retained from prior periods
+1320,Retail Sales - Rawalpindi/Islamabad,Revenue,Operating Revenue,Credit,Rawalpindi,Original,In-store retail & wholesale sales generated at Rawalpindi branch
+1390,Online Apparel Sales,Revenue,Operating Revenue,Credit,Online,Original,"E-commerce sales via website, IG, and WhatsApp"
+2000,Sales Discounts & Returns,Revenue,Contra-Revenue,Debit,Shared,Original,"Customer returns, refunds, markdowns, and discounts"
+2100,COGS - Apparel Stock Purchased/Freight Inbound & Carriage/E-commerce Packaging,COGS,Direct Cost,Debit,Shared,Original,"Direct cost of finished garments & fabric sold, inbound freight, and stitching labor"
+2110,Shop Rent - Rawalpindi/Islamabd,Expense,Operating Expense,Debit,Rawalpindi,Original,Monthly lease payment for Rawalpindi store
+2120,Utilities - Rawalpindi/Islamabad,Expense,Operating Expense,Debit,Rawalpindi,Original,Electricity (IESCO) and gas for Rawalpindi shop
+2130,Online Courier & Delivery Fees/Payment Gateway & Card POS Fees,Expense,Operating Expense,Debit,Online,Original,"Shipping fees paid to TCS, Trax, Leopard for COD & gateway charges"
+2140,"Marketing & Digital Advertising/Software, POS & Internet",Expense,Operating Expense,Debit,Shared,Original,"Meta/TikTok paid ads, influencer gifting, signage, and software"
+2145,"Salaries, Wages & Employee Benefits Expense (Admin & Retail)",Expense,Operating Expense,Debit,Shared,Added (Approved),"Gross salaries, allowances, and employer EOBI contributions for admin, design, store & retail staff"
+2150,Bank Interest & Scrap Income,Other Income,Non-Operating Income,Credit,Shared,Original,Misc interest income or scrap fabric sales
