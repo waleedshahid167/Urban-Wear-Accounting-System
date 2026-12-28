@@ -81,4 +81,4 @@ Bookkeeping · general ledger · AP/AR · bank reconciliation · inventory costi
 
 ## Contact
 **Waleed Shahid**, BBA Finance · [waleedshahid167@gmail.com](mailto:waleedshahid167@gmail.com)
-LinkedIn: `[your profile URL]` · GitHub: `[your profile URL]`
+LinkedIn: `[[(https://www.linkedin.com/in/waleed-shahid-6a79ba315)]` · GitHub: `[[(https://github.com/waleedshahid167)]`
